@@ -4,6 +4,8 @@ Uma página web moderna e responsiva desenvolvida para uma academia fictícia, c
 
 O projeto foi desenvolvido como prática de **desenvolvimento Front-end**, utilizando **HTML, CSS e JavaScript**, com foco na criação de uma interface organizada, responsiva e visualmente atrativa.
 
+🔗 Acesse o projeto online: https://fitlife-academia-orpin.vercel.app/
+
 ## 🎯 Objetivo do Projeto
 
 O objetivo do projeto é desenvolver uma página institucional para uma academia, colocando em prática conceitos fundamentais de desenvolvimento web, como:
@@ -17,10 +19,10 @@ O objetivo do projeto é desenvolver uma página institucional para uma academia
 
 ## 🚀 Tecnologias Utilizadas
 
-* **HTML5** — estrutura e semântica da página
-* **CSS3** — estilização, layout e responsividade
-* **JavaScript** — interações e funcionalidades
-* **Git/GitHub** — versionamento e gerenciamento do projeto
+* **HTML5** 
+* **CSS3**
+* **JavaScript** 
+* **Git/GitHub** 
 
 ## 💻 Funcionalidades
 
@@ -32,11 +34,23 @@ O objetivo do projeto é desenvolver uma página institucional para uma academia
 
 ## ▶️ Como Executar o Projeto
 
+### 1. Clone o repositório
+
+```bash
+git clone https://github.com/PriscilaDurao/FITLIFE-ACADEMIA.git
+```
+
+### 2. Acesse a pasta
+
+```bash
+cd FITLIFE-ACADEMIA
+```
+
 ### 3. Execute o projeto
 
 Abra o arquivo `index.html` diretamente no navegador.
 
 Também é possível utilizar a extensão **Live Server** no Visual Studio Code para visualizar o projeto durante o desenvolvimento.
 
-
 **Desenvolvido por Priscila Durão 💻**
+
